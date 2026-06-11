@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Courier+Prime&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'Courier Prime', monospace;
+  
+  --color-brand-primary: #001842;
+  --color-brand-primary-container: #002b6b;
+  --color-brand-secondary: #465d94;
+  --color-brand-gold: #C89B2B;
+  --color-brand-gold-tint: #ffdf9e;
+  --color-brand-background: #f7f9fc;
+}
+
+/* Glassmorphism panel base */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12.0px);
+  -webkit-backdrop-filter: blur(12.0px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.glass-panel-dark {
+  background: rgba(0, 24, 66, 0.85);
+  backdrop-filter: blur(12.0px);
+  -webkit-backdrop-filter: blur(12.0px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Simulated GIS map grid lines overlay */
+.map-grid {
+  background-image: 
+    linear-gradient(to right, rgba(0, 24, 66, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 24, 66, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Scrollbar customizations */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(70, 93, 148, 0.3);
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 24, 66, 0.5);
+}
+
+/* Smooth fade-in and scale animations */
+@keyframes fadeInSlide {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-slide {
+  animation: fadeInSlide 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+

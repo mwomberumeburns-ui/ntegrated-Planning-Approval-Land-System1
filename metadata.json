@@ -1,0 +1,6 @@
+{
+  "name": "Integrated Planning Approval & Land System",
+  "description": "An interactive, responsive platform for land parcel tracking, citizen application submissions, planning reviews, and municipal GIS records management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
