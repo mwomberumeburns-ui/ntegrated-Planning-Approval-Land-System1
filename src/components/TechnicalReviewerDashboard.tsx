@@ -247,28 +247,28 @@ export default function TechnicalReviewerDashboard({
                   <p className="text-[11px] text-slate-550 max-w-sm mt-0.5 leading-tight">Recommended outcomes will route to the planner dashboard for final administrative municipal decisioning.</p>
                 </div>
 
-                <div className="flex gap-2 self-end sm:self-auto text-xs w-full sm:w-auto">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs w-full lg:w-auto">
                   <button
                     onClick={() => handleRecommendAction('Revision Needed')}
-                    className="flex-1 sm:flex-initial px-4 py-2.5 bg-amber-500/10 hover:bg-amber-500/15 text-amber-700 font-bold uppercase tracking-wide rounded-xl transition-all flex items-center justify-center gap-1.5"
+                    className="w-full px-3 py-2.5 bg-amber-500/10 hover:bg-amber-500/15 text-amber-700 font-bold uppercase tracking-wide rounded-xl transition-all flex items-center justify-center gap-1.5"
                   >
-                    <AlertTriangle className="w-4 h-4" />
+                    <AlertTriangle className="w-3.5 h-3.5 shrink-0" />
                     <span>Recommend Revision</span>
                   </button>
 
                   <button
                     onClick={() => handleRecommendAction('Approved')}
-                    className="flex-1 sm:flex-initial px-4 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold uppercase tracking-wide rounded-xl transition-all flex items-center justify-center gap-1.5 shadow-sm"
+                    className="w-full px-3 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold uppercase tracking-wide rounded-xl transition-all flex items-center justify-center gap-1.5 shadow-sm"
                   >
-                    <CheckCircle className="w-4 h-4" />
+                    <CheckCircle className="w-3.5 h-3.5 shrink-0" />
                     <span>Recommend Approval</span>
                   </button>
 
                   <button
                     onClick={() => handleRecommendAction('Rejected')}
-                    className="flex-1 sm:flex-initial px-4 py-2.5 bg-rose-600 hover:bg-rose-700 text-white font-bold uppercase tracking-wide rounded-xl transition-all flex items-center justify-center gap-1.5 shadow-sm"
+                    className="w-full px-3 py-2.5 bg-rose-600 hover:bg-rose-700 text-white font-bold uppercase tracking-wide rounded-xl transition-all flex items-center justify-center gap-1.5 shadow-sm"
                   >
-                    <XCircle className="w-4 h-4" />
+                    <XCircle className="w-3.5 h-3.5 shrink-0" />
                     <span>Recommend Rejection</span>
                   </button>
                 </div>

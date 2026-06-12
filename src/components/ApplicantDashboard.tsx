@@ -218,12 +218,12 @@ export default function ApplicantDashboard({
               <button onClick={() => { setSearchTerm(''); setStatusFilter('All'); }} className="text-xs text-brand-primary underline mt-2 block mx-auto">Clear all filters</button>
             </div>
           ) : (
-            <table className="w-full text-left border-collapse min-w-[700px]">
+            <table className="w-full text-left border-collapse min-w-[500px] sm:min-w-full">
               <thead>
                 <tr className="bg-slate-50 border-b border-slate-200">
                   <th className="p-4 text-[10px] font-bold text-slate-500 uppercase tracking-wider">Tracking ID</th>
                   <th className="p-4 text-[10px] font-bold text-slate-500 uppercase tracking-wider">Project Name & Type</th>
-                  <th className="p-4 text-[10px] font-bold text-slate-500 uppercase tracking-wider">Submission Date</th>
+                  <th className="p-4 text-[10px] font-bold text-slate-500 uppercase tracking-wider hidden md:table-cell">Submission Date</th>
                   <th className="p-4 text-[10px] font-bold text-slate-500 uppercase tracking-wider">Status</th>
                   <th className="p-4 text-[10px] font-bold text-slate-500 uppercase tracking-wider text-right">Actions</th>
                 </tr>
@@ -238,7 +238,7 @@ export default function ApplicantDashboard({
                     <td className="p-4 whitespace-nowrap">
                       <div className="flex items-center gap-2.5">
                         <div className="w-8 h-8 rounded bg-brand-primary/5 text-brand-primary flex items-center justify-center font-mono text-xs font-bold shrink-0">
-                          ID
+                           ID
                         </div>
                         <div>
                           <p className="text-xs font-bold text-slate-800 font-mono tracking-wider">{app.trackingId}</p>
@@ -256,7 +256,7 @@ export default function ApplicantDashboard({
                       </div>
                     </td>
 
-                    <td className="p-4 whitespace-nowrap">
+                    <td className="p-4 whitespace-nowrap hidden md:table-cell">
                       <p className="text-xs text-slate-700 flex items-center gap-1.5">
                         <Calendar className="w-3.5 h-3.5 text-slate-400 shrink-0" /> {app.submissionDate}
                       </p>

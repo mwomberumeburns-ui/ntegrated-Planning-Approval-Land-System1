@@ -172,7 +172,7 @@ export default function ApplicationReview({
 
               <svg 
                 onClick={handleBlueprintClick}
-                className="w-full h-[340px] max-w-[600px] cursor-crosshair select-none relative z-10"
+                className="w-full h-auto aspect-[600/340] max-h-[340px] max-w-[600px] cursor-crosshair select-none relative z-10"
                 viewBox="0 0 600 340"
               >
                 {/* Simulated compass scale */}

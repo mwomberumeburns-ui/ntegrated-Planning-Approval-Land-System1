@@ -129,7 +129,7 @@ export default function MapView({ landPlots, onAddPlot }: MapViewProps) {
             {/* SVG Interactive Geometries */}
             <div className="relative min-h-[420px] flex items-center justify-center p-4">
               <svg 
-                className="w-full h-[420px] max-w-[660px] relative z-10 select-none cursor-pointer"
+                className="w-full h-auto aspect-[600/420] max-h-[420px] max-w-[660px] relative z-10 select-none cursor-pointer"
                 viewBox="0 0 600 420"
               >
                 {/* Scale Grid Marks */}

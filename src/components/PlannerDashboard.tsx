@@ -155,14 +155,14 @@ export default function PlannerDashboard({
               <p className="text-xs text-slate-400 mt-1">Excellent! All pending cases are fully processed under SLAs.</p>
             </div>
           ) : (
-            <table className="w-full text-left border-collapse min-w-[750px]">
+            <table className="w-full text-left border-collapse min-w-[500px] sm:min-w-full">
               <thead>
                 <tr className="bg-slate-50 border-b border-slate-200">
                   <th className="p-4 text-[10px] font-bold text-slate-500 uppercase tracking-wider">Priority</th>
                   <th className="p-4 text-[10px] font-bold text-slate-500 uppercase tracking-wider">Applicant & NID ID</th>
                   <th className="p-4 text-[10px] font-bold text-slate-500 uppercase tracking-wider">Project Proposal Name</th>
-                  <th className="p-4 text-[10px] font-bold text-slate-500 uppercase tracking-wider">Proposed Use</th>
-                  <th className="p-4 text-[10px] font-bold text-slate-500 uppercase tracking-wider">Date Submitted</th>
+                  <th className="p-4 text-[10px] font-bold text-slate-500 uppercase tracking-wider hidden sm:table-cell">Proposed Use</th>
+                  <th className="p-4 text-[10px] font-bold text-slate-500 uppercase tracking-wider hidden md:table-cell">Date Submitted</th>
                   <th className="p-4 text-[10px] font-bold text-slate-500 uppercase tracking-wider text-right">Verification</th>
                 </tr>
               </thead>
@@ -200,7 +200,7 @@ export default function PlannerDashboard({
                     </td>
 
                     {/* Proposed Land Use */}
-                    <td className="p-4 whitespace-nowrap">
+                    <td className="p-4 whitespace-nowrap hidden sm:table-cell">
                       <div>
                         <p className="text-xs text-slate-700 font-medium">{app.projectType}</p>
                         <p className="text-[10px] text-slate-400">{app.landUseType}</p>
@@ -208,7 +208,7 @@ export default function PlannerDashboard({
                     </td>
 
                     {/* Date Submitted with dynamic alarm */}
-                    <td className="p-4 whitespace-nowrap">
+                    <td className="p-4 whitespace-nowrap hidden md:table-cell">
                       <div className="flex items-center gap-1.5 text-xs text-slate-600">
                         <Clock className="w-3.5 h-3.5 text-slate-400" />
                         <span>{app.submissionDate}</span>
